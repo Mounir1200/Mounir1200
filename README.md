@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Hello, I’m Mounir DABIRE, GenAI Engineer in Angers, France. AI agents and RAG, from idea to production. Available immediately." />
+  <img src="assets/hero.svg" width="100%" alt="Hello, I’m Mounir DABIRE, GenAI Engineer in France. AI agents and RAG, from idea to production. Available immediately." />
 </p>
 
 <p align="center">
@@ -64,7 +64,7 @@ Reference case: a telecom billing dispute caused by a retroactive rate, where th
 ## My journey
 
 <p align="center">
-  <img src="assets/journey.svg" width="100%" alt="My journey: 2020, prep classes at La Salle in Ouagadougou; 2022, ESAIP in Angers, Big Data; 2023, Erasmus at KTU, Kaunas; 2024, data engineering at Moov Africa in Burkina Faso; 2024-2025, Erasmus at RWU, Ravensburg; 2025-2026, ESSCA in Angers, from intern to AI Developer; since 2026, volunteer Tech Lead of Alumni LSNB; next, your team?" />
+  <img src="assets/journey.svg" width="100%" alt="My journey: 2020, prep classes at La Salle in Ouagadougou; 2022, ESAIP in France, Big Data; 2023, Erasmus at KTU, Kaunas; 2024, data engineering at Moov Africa in Burkina Faso; 2024-2025, Erasmus at RWU, Ravensburg; 2025-2026, ESSCA, from intern to AI Developer; since 2026, volunteer Tech Lead of Alumni LSNB; next, your team?" />
 </p>
 
 ## Toolbox

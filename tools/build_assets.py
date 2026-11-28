@@ -254,7 +254,7 @@ def panel(height, fill, width=W, radius=28):
 # ---------------------------------------------------------------- hero
 
 HERO = {
-    "kicker": "GENAI ENGINEER  ·  ANGERS, FRANCE",
+    "kicker": "GENAI ENGINEER  ·  FRANCE",
     "hello": "Hello,",
     "name": "Mounir DABIRE",
     "tagline": "AI agents and RAG, from idea to production.",
@@ -300,7 +300,7 @@ def hero():
         part, _ = chip(x, y, label, 16, 36, fill=CR, stroke=B, ink=B, face="sg7", pad=16)
         chips += f'<g class="float" style="animation-delay:-{delay}s">{part}</g>'
     body = panel(h, P) + orbit + rise(0, left) + rise(0.15, status) + frame + chips
-    title = f"Hello, I’m {HERO['name']}, GenAI Engineer in Angers, France. {HERO['tagline']} {HERO['status']}."
+    title = f"Hello, I’m {HERO['name']}, GenAI Engineer in France. {HERO['tagline']} {HERO['status']}."
     return document(title, h, body)
 
 
@@ -567,11 +567,11 @@ def project_card(slug):
 
 JOURNEY = [
     ("2020", "Ouagadougou", "Prep classes · La Salle"),
-    ("2022", "Angers", "ESAIP · Big Data"),
+    ("2022", "France", "ESAIP · Big Data"),
     ("2023", "Kaunas", "Erasmus · KTU"),
     ("2024", "Burkina Faso", "Data · Moov Africa"),
     ("2024–25", "Ravensburg", "Erasmus · RWU"),
-    ("2025–26", "ESSCA, Angers", "Intern → AI Developer"),
+    ("2025–26", "ESSCA", "Intern → AI Developer"),
     ("2026 →", "Remote", "Tech Lead, Alumni LSNB"),
     ("Next", "Your team?", "GenAI Engineer"),
 ]
