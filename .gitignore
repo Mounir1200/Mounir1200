@@ -1,0 +1,6 @@
+__pycache__/
+.metrics/
+target/
+.coverage
+.preview/
+.claude/
