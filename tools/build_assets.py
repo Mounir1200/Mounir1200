@@ -257,9 +257,9 @@ HERO = {
     "kicker": "GENAI ENGINEER  ·  ANGERS, FRANCE",
     "hello": "Hello,",
     "name": "Mounir DABIRE",
-    "tagline": "Agents IA et RAG, de l’idée à la production.",
-    "status": "Disponible immédiatement",
-    "chips": [("RAG", 520, 92, 0.0), ("MCP", 790, 226, 1.4), ("Agents IA", 506, 318, 2.6)],
+    "tagline": "AI agents and RAG, from idea to production.",
+    "status": "Available immediately",
+    "chips": [("RAG", 520, 92, 0.0), ("MCP", 790, 226, 1.4), ("AI agents", 506, 318, 2.6)],
 }
 
 
@@ -300,17 +300,17 @@ def hero():
         part, _ = chip(x, y, label, 16, 36, fill=CR, stroke=B, ink=B, face="sg7", pad=16)
         chips += f'<g class="float" style="animation-delay:-{delay}s">{part}</g>'
     body = panel(h, P) + orbit + rise(0, left) + rise(0.15, status) + frame + chips
-    title = f"Hello, je suis {HERO['name']}, GenAI Engineer à Angers. {HERO['tagline']} {HERO['status']}."
+    title = f"Hello, I’m {HERO['name']}, GenAI Engineer in Angers, France. {HERO['tagline']} {HERO['status']}."
     return document(title, h, body)
 
 
 # ---------------------------------------------------------------- buttons
 
 BUTTONS = {
-    "btn-portfolio": ("Voir mon portfolio", "arrow", True),
+    "btn-portfolio": ("See my portfolio", "arrow", True),
     "btn-linkedin": ("LinkedIn", "arrow", False),
-    "btn-cv": ("CV en PDF", "download", False),
-    "btn-email": ("M’écrire", "mail", False),
+    "btn-cv": ("CV (PDF)", "download", False),
+    "btn-email": ("Email me", "mail", False),
 }
 
 
@@ -329,12 +329,12 @@ def button(label, icon_name, primary):
 # ---------------------------------------------------------------- figures
 
 FIGURES = [
-    ("briefcase", "3", "postes", "à l’ESSCA, du stage", "au poste de Développeur IA"),
-    ("people", "5", "développeurs", "menés à distance comme", "Tech Lead bénévole"),
-    ("network", "43", "membres", "dont 15 mentors depuis le", "lancement d’Alumni LSNB"),
-    ("shield", "645", "tests", "automatisés sur l’API", "d’Alumni LSNB"),
-    ("coin", "< 2 €", "par an", "de coût IA pour un job LLM", "hebdomadaire en production"),
-    ("timer", "8,8 h", "contre 60 h", "pour un banc LongMemEval", "complet sur UrdWell"),
+    ("briefcase", "3", "roles", "at ESSCA, from intern", "to AI Developer"),
+    ("people", "5", "developers", "led remotely as", "volunteer Tech Lead"),
+    ("network", "43", "members", "including 15 mentors since", "Alumni LSNB launched"),
+    ("shield", "645", "tests", "automated on the", "Alumni LSNB API"),
+    ("coin", "< €2", "a year", "AI cost of a weekly LLM", "job running in production"),
+    ("timer", "8.8 h", "vs 60 h", "for a full LongMemEval", "benchmark run on UrdWell"),
 ]
 
 
@@ -361,20 +361,20 @@ def figures():
         x = pad + (i % 2) * (tile_w + gap)
         y = pad + (i // 2) * (tile_h + gap)
         tiles += rise(0.08 * i, figure_tile(x, y, tile_w, tile_h, figure))
-    title = "En chiffres : " + " ; ".join(f"{big} {unit} {l1} {l2}" for _, big, unit, l1, l2 in FIGURES)
+    title = "By the numbers: " + " ; ".join(f"{big} {unit} {l1} {l2}" for _, big, unit, l1, l2 in FIGURES)
     return document(title, h, panel(h, B) + tiles)
 
 
 # ---------------------------------------------------------------- now
 
-NOW_STAMP = "MIS À JOUR · NOV. 2026"
+NOW_STAMP = "UPDATED · NOV. 2026"
 NOW = [
-    ("live", "Tech Lead bénévole · Alumni LSNB",
-     "Je mène 5 développeurs à distance ; la plateforme de mentorat des anciens du Lycée Scientifique National de Bobo-Dioulasso tourne en production."),
-    ("search", "Ouvert à mon prochain poste",
-     "GenAI Engineer ou Ingénieur IA : disponible immédiatement, mobile dans toute la France."),
-    ("spark", "J’explore d’autres directions",
-     "Des portfolios jouables : une planète 3D (Three.js + Rust/WebAssembly) et une ville en pixel art dessinée en code."),
+    ("live", "Volunteer Tech Lead · Alumni LSNB",
+     "I lead 5 developers remotely; the mentoring platform for alumni of the National Scientific High School of Bobo-Dioulasso is live in production."),
+    ("search", "Open to my next role",
+     "GenAI Engineer or AI Engineer: available immediately, open to remote and on-site roles across France."),
+    ("spark", "Exploring new directions",
+     "Playable portfolios: a 3D planet (Three.js + Rust/WebAssembly) and a pixel-art town drawn in code."),
 ]
 
 
@@ -401,7 +401,7 @@ def now():
         if i:
             body += f'<path d="M116 {y - 22}H840" stroke="{CR}" stroke-opacity=".25"/>'
         body += rise(0.1 * i, now_row(y, row))
-    title = "En ce moment : " + " ".join(f"{t}. {d}" for _, t, d in NOW)
+    title = "Right now: " + " ".join(f"{t}. {d}" for _, t, d in NOW)
     return document(title, h, body)
 
 
@@ -422,17 +422,17 @@ class Card:
 
 
 CARDS = {
-    "esscabot": Card("esscabot", "PRO  ·  ESSCA  ·  2025 → 2026", "L’ESSCABOT",
-                     "L’assistant pédagogique IA de l’ESSCA : conçu en PFE, mis en production, puis maintenu comme Développeur IA.",
+    "esscabot": Card("esscabot", "WORK  ·  ESSCA  ·  2025 → 2026", "ESSCABOT",
+                     "ESSCA’s AI teaching assistant: built in my final-year project, shipped to production, then run as AI Developer.",
                      ("FastAPI", "React · TS", "Azure", "LiveKit"), CR, B, C, PALETTE["sand"]),
-    "lsnb": Card("lsnb", "BÉNÉVOLE  ·  TECH LEAD  ·  DEPUIS SEPT. 2026", "Alumni LSNB",
-                 "La plateforme de mentorat des anciens élèves du LSNB (Burkina Faso), en production dès sa première semaine.",
+    "lsnb": Card("lsnb", "VOLUNTEER  ·  TECH LEAD  ·  SINCE SEPT. 2026", "Alumni LSNB",
+                 "The mentoring platform for alumni of the LSNB high school (Burkina Faso), in production since its first week.",
                  ("React 19", "Supabase", "Fastify", "OpenAI"), C, PALETTE["white"], P, CR),
-    "urdwell": Card("urdwell", "OPEN SOURCE  ·  MCP  ·  JUIN 2026", "UrdWell",
-                    "Un serveur MCP qui donne à Claude Code, Codex et Gemini CLI une mémoire d’une session à l’autre.",
+    "urdwell": Card("urdwell", "OPEN SOURCE  ·  MCP  ·  JUNE 2026", "UrdWell",
+                    "An MCP server that gives Claude Code, Codex and Gemini CLI a memory that lasts from one session to the next.",
                     ("Python", "MCP", "ONNX", "Parquet"), CR, B, C, PALETTE["sand"]),
-    "hindsight": Card("hindsight", "OPEN SOURCE  ·  AGENTS  ·  AOÛT 2026", "HindSight",
-                      "Juger une décision d’agent IA avec ce qu’il pouvait savoir à cet instant : faits bi-temporels, audit en lecture seule.",
+    "hindsight": Card("hindsight", "OPEN SOURCE  ·  AGENTS  ·  AUG. 2026", "HindSight",
+                      "Judging an AI agent’s decision by what it could know at that moment: bi-temporal facts, read-only audit.",
                       ("FastAPI", "CockroachDB", "Bedrock", "MCP"), B, CR, P, CR),
 }
 CARD_H = 300
@@ -453,8 +453,8 @@ def esscabot_visual(card):
     source = (
         f'<rect x="440" y="72" width="96" height="84" rx="16" fill="{sand}"/>'
         + icon("doc", 474, 82, 28, B, 2)
-        + text(488, 132, "Cours", 14, "sg7", B, anchor="middle")
-        + text(488, 148, "LMS", 14, "sg7", B, anchor="middle")
+        + text(488, 132, "Course", 14, "sg7", B, anchor="middle")
+        + text(488, 148, "content", 14, "sg7", B, anchor="middle")
     )
     flows = (
         f'<path class="flow" d="M538 114H582" stroke="{C}" stroke-width="2.5" stroke-dasharray="4 6" fill="none"/>'
@@ -466,7 +466,7 @@ def esscabot_visual(card):
     rag = (
         f'<circle cx="634" cy="114" r="50" fill="{C}"/>'
         + text(634, 114, "RAG", 24, "sg7", white, anchor="middle")
-        + text(634, 134, "vectoriel", 13, "sg5", CR, anchor="middle")
+        + text(634, 134, "vector", 13, "sg5", CR, anchor="middle")
         + text(634, 186, "Azure AI Search", 13, "sg7", B, anchor="middle")
     )
     bots = "".join(
@@ -476,14 +476,14 @@ def esscabot_visual(card):
     )
     access = (
         icon("lock", 440, 211, 22, C, 2)
-        + chip_row(470, 207, ("enseignants", "étudiants", "collaborateurs"), 370, size=13, h=28, fill=white, stroke=B, ink=B, pad=12)
-        + text(440, 262, "3 profils d’accès · Microsoft Graph + Azure AD", 13, "sg5", B, max_width=400)
+        + chip_row(470, 207, ("faculty", "students", "staff"), 370, size=13, h=28, fill=white, stroke=B, ink=B, pad=12)
+        + text(440, 262, "3 access roles · Microsoft Graph + Azure AD", 13, "sg5", B, max_width=400)
     )
     return source + flows + rag + bots + access
 
 
-LSNB_STATS = [("43", "membres"), ("15", "mentors"), ("34", "PR fusionnées"),
-              ("45", "migrations SQL"), ("645", "tests API"), ("28/28", "tables en RLS")]
+LSNB_STATS = [("43", "members"), ("15", "mentors"), ("34", "merged PRs"),
+              ("45", "SQL migrations"), ("645", "API tests"), ("28/28", "RLS tables")]
 
 
 def lsnb_visual(card):
@@ -497,12 +497,12 @@ def lsnb_visual(card):
             + text(x + 16, y + 46, big, 32, "sg7", P, max_width=tile_w - 24)
             + text(x + 16, y + 74, label, 14, "sg5", CR, max_width=tile_w - 24)
         ))
-    return svg + text(440, 268, "Au 28 novembre 2026", 13, "sg5", CR, max_width=400)
+    return svg + text(440, 268, "As of November 28, 2026", 13, "sg5", CR, max_width=400)
 
 
 URDWELL_BARS = [
-    ("Rappel top-1 · 419 questions LongMemEval", 0.60, [("Vectoriel seul", 0.55, "0,55", False), ("Hybride BM25 + RRF", 0.60, "0,60", True)]),
-    ("Durée d’un banc complet", 60, [("Avant", 60, "60 h", False), ("Index réutilisés", 8.8, "8,8 h", True)]),
+    ("Top-1 recall · 419 LongMemEval questions", 0.60, [("Vector only", 0.55, "0.55", False), ("Hybrid BM25 + RRF", 0.60, "0.60", True)]),
+    ("Full benchmark run time", 60, [("Before", 60, "60 h", False), ("Reused indexes", 8.8, "8.8 h", True)]),
 ]
 
 
@@ -527,20 +527,20 @@ def urdwell_visual(card):
     return bar_group(66, URDWELL_BARS[0]) + bar_group(176, URDWELL_BARS[1])
 
 
-HINDSIGHT_STATS = [("35", "scénarios de test"), ("7", "familles de verdict"), ("8,5 s", "par audit complet")]
+HINDSIGHT_STATS = [("35", "test scenarios"), ("7", "verdict families"), ("8.5 s", "per full audit")]
 
 
 def hindsight_visual(card):
-    days = [(470, "1 juil."), (560, "2 juil."), (650, "3 juil."), (740, "4 juil."), (830, "5 juil.")]
+    days = [(470, "Jul 1"), (560, "Jul 2"), (650, "Jul 3"), (740, "Jul 4"), (830, "Jul 5")]
     timeline = (
         f'<path d="M452 76V68H560V76" fill="none" stroke="{P}" stroke-width="2" stroke-linejoin="round"/>'
-        + text(450, 60, "Ce que l’agent pouvait savoir", 13, "sg7", P, max_width=260)
+        + text(450, 60, "What the agent could know", 13, "sg7", P, max_width=260)
         + f'<path d="M450 110H836" stroke="{CR}" stroke-opacity=".5" stroke-width="2"/>'
         + "".join(text(x, 136, label, 12, "sg5", CR, anchor="middle") for x, label in days)
-        + f'<circle cx="560" cy="110" r="8" fill="{CR}"/>' + text(560, 92, "Facture", 13, "sg7", CR, anchor="middle")
-        + f'<path d="M650 101l9 9-9 9-9-9z" fill="{P}"/>' + text(650, 92, "Tarif rétroactif", 13, "sg7", P, anchor="middle")
+        + f'<circle cx="560" cy="110" r="8" fill="{CR}"/>' + text(560, 92, "Bill", 13, "sg7", CR, anchor="middle")
+        + f'<path d="M650 101l9 9-9 9-9-9z" fill="{P}"/>' + text(650, 92, "Retroactive rate", 13, "sg7", P, anchor="middle")
     )
-    verdict, _ = chip(450, 152, "Verdict : erreur non connaissable", 15, 34, fill=CR, stroke=None, ink=B, face="sg7", pad=16)
+    verdict, _ = chip(450, 152, "Verdict: unknowable error", 15, 34, fill=CR, stroke=None, ink=B, face="sg7", pad=16)
     stats = "".join(
         text(450 + i * 132, 236, big, 30, "sg7", P) + text(450 + i * 132, 258, label, 13, "sg5", CR, max_width=124)
         for i, (big, label) in enumerate(HINDSIGHT_STATS)
@@ -550,10 +550,10 @@ def hindsight_visual(card):
 
 VISUALS = {"esscabot": esscabot_visual, "lsnb": lsnb_visual, "urdwell": urdwell_visual, "hindsight": hindsight_visual}
 CARD_TITLES = {
-    "esscabot": "L’ESSCABOT : contenus des cours indexés dans Azure AI Search, RAG vectoriel, plusieurs assistants, 3 profils d’accès.",
-    "lsnb": "Alumni LSNB : 43 membres, 15 mentors, 34 pull requests fusionnées, 45 migrations SQL, 645 tests API, RLS sur 28 tables sur 28.",
-    "urdwell": "UrdWell : rappel top-1 de 0,55 à 0,60 sur 419 questions LongMemEval, banc complet de 60 h à 8,8 h.",
-    "hindsight": "HindSight : 35 scénarios de test, 7 familles de verdict, audit complet en 8,5 secondes.",
+    "esscabot": "ESSCABOT: course content indexed in Azure AI Search, vector RAG, several assistants, 3 access roles.",
+    "lsnb": "Alumni LSNB: 43 members, 15 mentors, 34 merged pull requests, 45 SQL migrations, 645 API tests, RLS on 28 of 28 tables.",
+    "urdwell": "UrdWell: top-1 recall from 0.55 to 0.60 on 419 LongMemEval questions, full benchmark run cut from 60 h to 8.8 h.",
+    "hindsight": "HindSight: 35 test scenarios, 7 verdict families, full audit in 8.5 seconds.",
 }
 
 
@@ -566,14 +566,14 @@ def project_card(slug):
 # ---------------------------------------------------------------- journey
 
 JOURNEY = [
-    ("2020", "Ouagadougou", "CPGE La Salle"),
+    ("2020", "Ouagadougou", "Prep classes · La Salle"),
     ("2022", "Angers", "ESAIP · Big Data"),
     ("2023", "Kaunas", "Erasmus · KTU"),
     ("2024", "Burkina Faso", "Data · Moov Africa"),
     ("2024–25", "Ravensburg", "Erasmus · RWU"),
-    ("2025–26", "ESSCA, Angers", "Stage → PFE → Dév. IA"),
-    ("2026 →", "À distance", "Tech Lead Alumni LSNB"),
-    ("Demain", "Votre équipe ?", "GenAI Engineer"),
+    ("2025–26", "ESSCA, Angers", "Intern → AI Developer"),
+    ("2026 →", "Remote", "Tech Lead, Alumni LSNB"),
+    ("Next", "Your team?", "GenAI Engineer"),
 ]
 ROW_X = (120, 320, 520, 720)
 ROW_Y = (110, 310)
@@ -616,19 +616,19 @@ def journey():
     )
     stops = "".join(rise(0.07 * i, stop(i, step)) for i, step in enumerate(JOURNEY))
     css = "@keyframes travel{from{offset-distance:0%}to{offset-distance:100%}}"
-    title = "Mon parcours : " + " ; ".join(f"{y}, {p} : {r}" for y, p, r in JOURNEY)
+    title = "My journey: " + " ; ".join(f"{y}, {p} : {r}" for y, p, r in JOURNEY)
     return document(title, h, panel(h, CR) + route + traveler + stops, css=css)
 
 
 # ---------------------------------------------------------------- toolbox
 
 TOOLBOX = [
-    ("IA GÉNÉRATIVE", ["Agents IA", "Tool calling", "Multi-agents", "MCP / FastMCP", "RAG", "Recherche hybride BM25 + RRF",
-                       "Embeddings", "LLM-as-a-judge", "Guardrails", "Voix temps réel"]),
-    ("MODÈLES ET API", ["OpenAI", "Claude", "Gemini", "Mistral AI", "Hugging Face", "Ollama", "ElevenLabs", "Deepgram"]),
+    ("GENERATIVE AI", ["AI agents", "Tool calling", "Multi-agent systems", "MCP / FastMCP", "RAG", "Hybrid search BM25 + RRF",
+                       "Embeddings", "LLM-as-a-judge", "Guardrails", "Real-time voice"]),
+    ("MODELS AND APIS", ["OpenAI", "Claude", "Gemini", "Mistral AI", "Hugging Face", "Ollama", "ElevenLabs", "Deepgram"]),
     ("DATA", ["Data Lakehouse", "Batch & streaming", "Spark", "Kafka", "Hadoop", "Parquet", "CockroachDB", "Power BI"]),
 ]
-TOOLBOX_HIGHLIGHT = ("Agents IA", "RAG", "MCP / FastMCP")
+TOOLBOX_HIGHLIGHT = ("AI agents", "RAG", "MCP / FastMCP")
 
 
 def toolbox():
@@ -639,7 +639,7 @@ def toolbox():
         body += chips
         y += 30 + height + 34
     h = y - 34 + pad
-    title = "Boîte à outils : " + " ; ".join(f"{label.capitalize()} : {', '.join(items)}" for label, items in TOOLBOX)
+    title = "Toolbox: " + " ; ".join(f"{label.capitalize()} : {', '.join(items)}" for label, items in TOOLBOX)
     return document(title, h, panel(h, CR) + body)
 
 
