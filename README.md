@@ -1,76 +1,76 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Hello, je suis Mounir DABIRE, GenAI Engineer à Angers. Agents IA et RAG, de l’idée à la production. Disponible immédiatement." />
+  <img src="assets/hero.svg" width="100%" alt="Hello, I’m Mounir DABIRE, GenAI Engineer in Angers, France. AI agents and RAG, from idea to production. Available immediately." />
 </p>
 
 <p align="center">
-  <a href="https://mounir1200.github.io/Mounir/"><img src="assets/btn-portfolio.svg" height="48" alt="Voir mon portfolio" /></a>
+  <a href="https://mounir1200.github.io/Mounir/"><img src="assets/btn-portfolio.svg" height="48" alt="See my portfolio" /></a>
   <a href="https://www.linkedin.com/in/mounir-dabire/"><img src="assets/btn-linkedin.svg" height="48" alt="LinkedIn" /></a>
-  <a href="https://mounir1200.github.io/Mounir/assets/Mounir-DABIRE-CV.pdf"><img src="assets/btn-cv.svg" height="48" alt="Télécharger mon CV en PDF" /></a>
-  <a href="mailto:mounirdabire47@gmail.com"><img src="assets/btn-email.svg" height="48" alt="M’écrire un e-mail" /></a>
+  <a href="https://mounir1200.github.io/Mounir/assets/Mounir-DABIRE-CV-EN.pdf"><img src="assets/btn-cv.svg" height="48" alt="Download my CV as a PDF" /></a>
+  <a href="mailto:mounirdabire47@gmail.com"><img src="assets/btn-email.svg" height="48" alt="Email me" /></a>
 </p>
 
-Ingénieur IA générative, diplômé de l’ESAIP (spécialité Big Data). À l’ESSCA, j’ai conçu l’ESSCABOT pendant mon projet de fin d’études, je l’ai mis en production, puis je l’ai fait évoluer comme Développeur IA. Je travaille avec les équipes métier, du recueil du besoin jusqu’à l’exploitation : évaluation des réponses, sécurité des accès, coût des modèles.
+Generative AI engineer with an engineering degree from ESAIP (Big Data). At ESSCA, I designed ESSCABOT during my final-year project, shipped it to production, then kept improving it as AI Developer. I work directly with business teams, from requirements to production operations: answer evaluation, access security and model cost control.
 
-## En chiffres
+## By the numbers
 
 <p align="center">
-  <img src="assets/figures.svg" width="100%" alt="En chiffres : 3 postes à l’ESSCA, du stage au poste de Développeur IA ; 5 développeurs menés à distance comme Tech Lead bénévole ; 43 membres dont 15 mentors depuis le lancement d’Alumni LSNB ; 645 tests automatisés sur l’API d’Alumni LSNB ; moins de 2 € par an de coût IA pour un job LLM hebdomadaire ; 8,8 h au lieu de 60 h pour un banc LongMemEval complet sur UrdWell." />
+  <img src="assets/figures.svg" width="100%" alt="By the numbers: 3 roles at ESSCA, from intern to AI Developer; 5 developers led remotely as volunteer Tech Lead; 43 members including 15 mentors since Alumni LSNB launched; 645 automated tests on the Alumni LSNB API; under €2 a year of AI cost for a weekly LLM job in production; 8.8 hours instead of 60 for a full LongMemEval benchmark run on UrdWell." />
 </p>
 
-<sub>Chiffres au 28 novembre 2026, tirés de mes CV, du tableau de bord d’Alumni LSNB et de l’API GitHub.</sub>
+<sub>Figures as of November 28, 2026, from my CV, the Alumni LSNB dashboard and the GitHub API.</sub>
 
-## En ce moment
+## Right now
 
 <p align="center">
-  <img src="assets/now.svg" width="100%" alt="En ce moment : Tech Lead bénévole d’Alumni LSNB, je mène 5 développeurs à distance et la plateforme tourne en production. Ouvert à mon prochain poste de GenAI Engineer ou d’Ingénieur IA, disponible immédiatement, mobile dans toute la France. J’explore des portfolios jouables en 3D et en pixel art." />
+  <img src="assets/now.svg" width="100%" alt="Right now: volunteer Tech Lead of Alumni LSNB, I lead 5 developers remotely and the platform is live in production. Open to my next role as GenAI Engineer or AI Engineer, available immediately, open to remote and on-site roles across France. Exploring playable portfolios in 3D and pixel art." />
 </p>
 
-## Ce que j’ai construit
+## What I’ve built
 
 <p align="center">
-  <img src="assets/card-esscabot.svg" width="100%" alt="L’ESSCABOT : contenus des cours indexés dans Azure AI Search, RAG vectoriel, plusieurs assistants, trois profils d’accès." />
+  <img src="assets/card-esscabot.svg" width="100%" alt="ESSCABOT: course content indexed in Azure AI Search, vector RAG, several assistants, three access roles." />
 </p>
 
-Une architecture mutualisée déploie plusieurs assistants adaptés aux cours, chacun avec son corpus, ses consignes et son modèle. Chat vocal en temps réel (LiveKit, Deepgram, ElevenLabs, avatar), réponses évaluées par un LLM juge, guardrails d’Azure AI Foundry et consentement éclairé révocable. Code propriété de l’ESSCA.
+A shared architecture deploys several course-specific assistants, each with its own corpus, prompt and model. Real-time voice chat (LiveKit, Deepgram, ElevenLabs, avatar), answers evaluated with LLM-as-a-judge, Azure AI Foundry guardrails and a revocable informed-consent process. The code belongs to ESSCA.
 
 <p align="center">
-  <img src="assets/card-lsnb.svg" width="100%" alt="Alumni LSNB : 43 membres, 15 mentors, 34 pull requests fusionnées, 45 migrations SQL, 645 tests API, RLS sur 28 tables sur 28." />
+  <img src="assets/card-lsnb.svg" width="100%" alt="Alumni LSNB: 43 members, 15 mentors, 34 merged pull requests, 45 SQL migrations, 645 API tests, RLS on 28 of 28 tables." />
 </p>
 
-Je dirige une équipe de 5 développeurs : réunions, arbitrage des fonctionnalités, choix d’architecture. Un job LLM hebdomadaire rédige des portraits d’alumni ; chaque paragraphe cite le profil et tout chiffre non sourcé fait rejeter l’article, pour moins de 2 € de coût IA par an. Plateforme ouverte à des lycéens : validation des inscriptions, blocage et signalement, limites de débit, CAPTCHA, CSP.
+I lead a team of 5 developers: meetings, feature triage, architecture decisions. A weekly LLM job writes alumni portraits; each paragraph must cite the profile and any unsourced number gets the article rejected, for under €2 of AI cost a year. The platform is open to high-school students, so it has sign-up approval, blocking and reporting, rate limiting, CAPTCHA and CSP.
 
 <p align="center">
-  <a href="https://github.com/Mounir1200/urdwell-mcp"><img src="assets/card-urdwell.svg" width="100%" alt="UrdWell : rappel top-1 de 0,55 à 0,60 sur 419 questions LongMemEval, banc complet ramené de 60 h à 8,8 h." /></a>
+  <a href="https://github.com/Mounir1200/urdwell-mcp"><img src="assets/card-urdwell.svg" width="100%" alt="UrdWell: top-1 recall from 0.55 to 0.60 on 419 LongMemEval questions, full benchmark run cut from 60 hours to 8.8." /></a>
 </p>
 
-Protocole LongMemEval retenu après un état de l’art (MemGPT, Mem0, A-Mem, Zep). La recherche hybride BM25 + RRF complète la similarité cosinus, et un installeur en une ligne détecte chaque agent installé pour le câbler. Apache-2.0. [Voir le dépôt →](https://github.com/Mounir1200/urdwell-mcp)
+LongMemEval became the evaluation protocol after a review of the field (MemGPT, Mem0, A-Mem, Zep). Hybrid search with BM25 and RRF complements cosine similarity, and a one-line installer detects each installed agent and wires it in. Apache-2.0. [See the repository →](https://github.com/Mounir1200/urdwell-mcp)
 
 <p align="center">
-  <a href="https://github.com/Mounir1200/HindSight"><img src="assets/card-hindsight.svg" width="100%" alt="HindSight : 35 scénarios de test, 7 familles de verdict, audit complet en 8,5 secondes." /></a>
+  <a href="https://github.com/Mounir1200/HindSight"><img src="assets/card-hindsight.svg" width="100%" alt="HindSight: 35 test scenarios, 7 verdict families, full audit in 8.5 seconds." /></a>
 </p>
 
-Cas de référence : un litige de facturation télécom causé par un tarif rétroactif, où le verdict sépare l’erreur fautive de l’erreur non connaissable. Boucle d’agents bornée à un seul outil en lecture seule, sur CockroachDB, AWS Bedrock, ECS et Lambda. Apache-2.0. [Voir le dépôt →](https://github.com/Mounir1200/HindSight)
+Reference case: a telecom billing dispute caused by a retroactive rate, where the verdict separates a culpable error from an unknowable one. An agent loop bounded to a single read-only tool, on CockroachDB, AWS Bedrock, ECS and Lambda. Apache-2.0. [See the repository →](https://github.com/Mounir1200/HindSight)
 
 <details>
-<summary><b>Autres projets</b></summary>
+<summary><b>More projects</b></summary>
 <br />
 
-- [**Grant Copilot**](https://github.com/Mounir1200/Grant-Copilot) : un agent Slack qui trouve des subventions fédérales américaines sur Grants.gov, les filtre et prépare un brouillon de dossier à relire.
-- [**ADQUA**](https://github.com/Mounir1200/Ad-qua) : un CV en PDF et une page carrière suffisent pour classer les offres selon leur proximité avec le profil.
-- **ChartMind** (privé) : une application web et mobile qui aide à lire les graphiques financiers avec l’IA.
+- [**Grant Copilot**](https://github.com/Mounir1200/Grant-Copilot): a Slack agent that finds U.S. federal grants on Grants.gov, filters them and prepares a draft application for review.
+- [**ADQUA**](https://github.com/Mounir1200/Ad-qua): give it a PDF résumé and a company careers page, and it ranks the openings by how well they match the profile.
+- **ChartMind** (private): a web and mobile app that helps people read financial charts with AI.
 
 </details>
 
-## Mon parcours
+## My journey
 
 <p align="center">
-  <img src="assets/journey.svg" width="100%" alt="Mon parcours : 2020, CPGE La Salle à Ouagadougou ; 2022, ESAIP à Angers, spécialité Big Data ; 2023, Erasmus à KTU, Kaunas ; 2024, data engineering chez Moov Africa au Burkina Faso ; 2024-2025, Erasmus à RWU, Ravensburg ; 2025-2026, ESSCA à Angers, du stage au poste de Développeur IA ; depuis 2026, Tech Lead bénévole d’Alumni LSNB ; demain, votre équipe ?" />
+  <img src="assets/journey.svg" width="100%" alt="My journey: 2020, prep classes at La Salle in Ouagadougou; 2022, ESAIP in Angers, Big Data; 2023, Erasmus at KTU, Kaunas; 2024, data engineering at Moov Africa in Burkina Faso; 2024-2025, Erasmus at RWU, Ravensburg; 2025-2026, ESSCA in Angers, from intern to AI Developer; since 2026, volunteer Tech Lead of Alumni LSNB; next, your team?" />
 </p>
 
-## Boîte à outils
+## Toolbox
 
 <p align="center">
-  <img src="assets/toolbox.svg" width="100%" alt="Boîte à outils : agents IA, tool calling, multi-agents, MCP, RAG, recherche hybride BM25 + RRF, embeddings, LLM-as-a-judge, guardrails, voix temps réel ; OpenAI, Claude, Gemini, Mistral AI, Hugging Face, Ollama, ElevenLabs, Deepgram ; Data Lakehouse, batch et streaming, Spark, Kafka, Hadoop, Parquet, CockroachDB, Power BI." />
+  <img src="assets/toolbox.svg" width="100%" alt="Toolbox: AI agents, tool calling, multi-agent systems, MCP, RAG, hybrid search with BM25 and RRF, embeddings, LLM-as-a-judge, guardrails, real-time voice; OpenAI, Claude, Gemini, Mistral AI, Hugging Face, Ollama, ElevenLabs, Deepgram; Data Lakehouse, batch and streaming, Spark, Kafka, Hadoop, Parquet, CockroachDB, Power BI." />
 </p>
 
 <table align="center">
@@ -83,32 +83,32 @@ Cas de référence : un litige de facturation télécom causé par un tarif rét
     <td><img src="https://skillicons.dev/icons?i=azure,aws,docker,githubactions,postgres,supabase,mongodb,kafka&perline=8" height="40" alt="Azure, AWS, Docker, GitHub Actions, PostgreSQL, Supabase, MongoDB, Kafka" /></td>
   </tr>
   <tr>
-    <td><b>Créatif</b></td>
+    <td><b>Creative</b></td>
     <td><img src="https://skillicons.dev/icons?i=threejs,rust,wasm,vite,figma,git&perline=8" height="40" alt="Three.js, Rust, WebAssembly, Vite, Figma, Git" /></td>
   </tr>
 </table>
 
-<p align="center"><sub>Français et mooré (langues maternelles) · anglais courant, TOEIC 910/990 · allemand débutant</sub></p>
+<p align="center"><sub>French and Mooré (native) · English, fluent, TOEIC 910/990 · German, beginner</sub></p>
 
-## Mes portfolios jouables
+## Playable portfolios
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://mounir1200.github.io/mounir-town/"><img src="assets/portfolio-town.webp" width="100%" alt="Mounir Town : une ville en pixel art où chaque bâtiment ouvre une partie du portfolio" /></a>
-      <br /><b><a href="https://mounir1200.github.io/mounir-town/">Mounir Town</a></b> : une ville en pixel art, dessinée en code (JavaScript, Canvas 2D).
+      <a href="https://mounir1200.github.io/mounir-town/"><img src="assets/portfolio-town.webp" width="100%" alt="Mounir Town: a pixel-art town where each building opens a part of the portfolio" /></a>
+      <br /><b><a href="https://mounir1200.github.io/mounir-town/">Mounir Town</a></b>: a pixel-art town drawn in code (JavaScript, Canvas 2D).
     </td>
     <td width="50%" valign="top">
-      <a href="https://mounir1200.github.io/planete-mounir/"><img src="assets/portfolio-planete.webp" width="100%" alt="Planète Mounir : une petite planète en 3D à parcourir, quinze lieux retracent le parcours" /></a>
-      <br /><b><a href="https://mounir1200.github.io/planete-mounir/">Planète Mounir</a></b> : une planète 3D à parcourir (Three.js + Rust/WebAssembly).
+      <a href="https://mounir1200.github.io/planete-mounir/"><img src="assets/portfolio-planete.webp" width="100%" alt="Planète Mounir: a small 3D planet to explore, where fifteen places retrace my journey" /></a>
+      <br /><b><a href="https://mounir1200.github.io/planete-mounir/">Planète Mounir</a></b>: a 3D planet to explore (Three.js + Rust/WebAssembly).
     </td>
   </tr>
 </table>
 
-## Mon koi du jour
+## Koi of the day
 
 <p align="center">
-  <img src="koi/koi.gif" width="512" alt="Mon koi, dessiné chaque nuit à partir de mon activité GitHub" />
+  <img src="koi/koi.gif" width="512" alt="My koi, drawn every night from my GitHub activity" />
 </p>
 
-<p align="center"><sub>Redessiné chaque nuit par <a href="https://github.com/yalongwastaken/git-koi">git-koi</a> à partir de mon activité GitHub : 420 contributions en 2026.</sub></p>
+<p align="center"><sub>Redrawn every night by <a href="https://github.com/yalongwastaken/git-koi">git-koi</a> from my GitHub activity: 420 contributions in 2026.</sub></p>
