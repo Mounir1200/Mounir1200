@@ -111,4 +111,4 @@ Reference case: a telecom billing dispute caused by a retroactive rate, where th
   <img src="koi/koi.gif" width="512" alt="My koi, drawn every night from my GitHub activity" />
 </p>
 
-<p align="center"><sub>Redrawn every night by <a href="https://github.com/yalongwastaken/git-koi">git-koi</a> from my GitHub activity: 420 contributions in 2026.</sub></p>
+<p align="center"><sub>Redrawn every night by <a href="https://github.com/yalongwastaken/git-koi">git-koi</a> from my GitHub activity: 488 contributions in 2026, as of December 24.</sub></p>
