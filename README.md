@@ -14,10 +14,10 @@ Generative AI engineer with an engineering degree from ESAIP (Big Data). At ESSC
 ## By the numbers
 
 <p align="center">
-  <img src="assets/figures.svg" width="100%" alt="By the numbers: 3 roles at ESSCA, from intern to AI Developer; 5 developers led remotely as volunteer Tech Lead; 43 members including 15 mentors since Alumni LSNB launched; 645 automated tests on the Alumni LSNB API; under €2 a year of AI cost for a weekly LLM job in production; 8.8 hours instead of 60 for a full LongMemEval benchmark run on UrdWell." />
+  <img src="assets/figures.svg" width="100%" alt="By the numbers: 3 roles at ESSCA, from intern to AI Developer; 5 developers led remotely as volunteer Tech Lead; 67 members including 18 mentors since Alumni LSNB launched; 645 automated tests on the Alumni LSNB API; under €2 a year of AI cost for a weekly LLM job in production; 8.8 hours instead of 60 for a full LongMemEval benchmark run on UrdWell." />
 </p>
 
-<sub>Figures as of November 28, 2026, from my CV, the Alumni LSNB dashboard and the GitHub API.</sub>
+<sub>Alumni LSNB members and mentors as of December 24, 2026, from its dashboard. Other figures as of November 28, 2026, from my CV and the GitHub API.</sub>
 
 ## Right now
 
@@ -34,7 +34,7 @@ Generative AI engineer with an engineering degree from ESAIP (Big Data). At ESSC
 A shared architecture deploys several course-specific assistants, each with its own corpus, prompt and model. Real-time voice chat (LiveKit, Deepgram, ElevenLabs, avatar), answers evaluated with LLM-as-a-judge, Azure AI Foundry guardrails and a revocable informed-consent process. The code belongs to ESSCA.
 
 <p align="center">
-  <img src="assets/card-lsnb.svg" width="100%" alt="Alumni LSNB: 43 members, 15 mentors, 34 merged pull requests, 45 SQL migrations, 645 API tests, RLS on 28 of 28 tables." />
+  <img src="assets/card-lsnb.svg" width="100%" alt="Alumni LSNB: 67 members, 18 mentors, 34 merged pull requests, 45 SQL migrations, 645 API tests, RLS on 28 of 28 tables." />
 </p>
 
 I lead a team of 5 developers: meetings, feature triage, architecture decisions. A weekly LLM job writes alumni portraits; each paragraph must cite the profile and any unsourced number gets the article rejected, for under €2 of AI cost a year. The platform is open to high-school students, so it has sign-up approval, blocking and reporting, rate limiting, CAPTCHA and CSP.

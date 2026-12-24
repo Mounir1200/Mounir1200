@@ -26,6 +26,12 @@ class BuildTest(unittest.TestCase):
             self.assertIn(f">{big}<", self.built["figures"].replace("&lt;", "<"))
             self.assertIn(f">{unit}<", self.built["figures"])
 
+    def test_the_readme_describes_the_lsnb_card_as_it_is_drawn(self):
+        description = build_assets.CARD_TITLES["lsnb"]
+        for big, _ in build_assets.LSNB_STATS:
+            self.assertIn(big.replace("/", " of "), description)
+        self.assertIn(f'alt="{description}"', check_assets.README.read_text(encoding="utf-8"))
+
     def test_only_the_fonts_an_image_uses_are_embedded(self):
         self.assertIn("font-family:IS", self.built["hero"])
         self.assertNotIn("font-family:IS", self.built["btn-cv"])

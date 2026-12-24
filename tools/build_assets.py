@@ -331,7 +331,7 @@ def button(label, icon_name, primary):
 FIGURES = [
     ("briefcase", "3", "roles", "at ESSCA, from intern", "to AI Developer"),
     ("people", "5", "developers", "led remotely as", "volunteer Tech Lead"),
-    ("network", "43", "members", "including 15 mentors since", "Alumni LSNB launched"),
+    ("network", "67", "members", "including 18 mentors since", "Alumni LSNB launched"),
     ("shield", "645", "tests", "automated on the", "Alumni LSNB API"),
     ("coin", "< €2", "a year", "AI cost of a weekly LLM", "job running in production"),
     ("timer", "8.8 h", "vs 60 h", "for a full LongMemEval", "benchmark run on UrdWell"),
@@ -482,7 +482,7 @@ def esscabot_visual(card):
     return source + flows + rag + bots + access
 
 
-LSNB_STATS = [("43", "members"), ("15", "mentors"), ("34", "merged PRs"),
+LSNB_STATS = [("67", "members"), ("18", "mentors"), ("34", "merged PRs"),
               ("45", "SQL migrations"), ("645", "API tests"), ("28/28", "RLS tables")]
 
 
@@ -497,7 +497,7 @@ def lsnb_visual(card):
             + text(x + 16, y + 46, big, 32, "sg7", P, max_width=tile_w - 24)
             + text(x + 16, y + 74, label, 14, "sg5", CR, max_width=tile_w - 24)
         ))
-    return svg + text(440, 268, "As of November 28, 2026", 13, "sg5", CR, max_width=400)
+    return svg + text(440, 268, "Network: Dec 24, 2026 · Build: Nov 28, 2026", 13, "sg5", CR, max_width=400)
 
 
 URDWELL_BARS = [
@@ -551,7 +551,7 @@ def hindsight_visual(card):
 VISUALS = {"esscabot": esscabot_visual, "lsnb": lsnb_visual, "urdwell": urdwell_visual, "hindsight": hindsight_visual}
 CARD_TITLES = {
     "esscabot": "ESSCABOT: course content indexed in Azure AI Search, vector RAG, several assistants, 3 access roles.",
-    "lsnb": "Alumni LSNB: 43 members, 15 mentors, 34 merged pull requests, 45 SQL migrations, 645 API tests, RLS on 28 of 28 tables.",
+    "lsnb": "Alumni LSNB: 67 members, 18 mentors, 34 merged pull requests, 45 SQL migrations, 645 API tests, RLS on 28 of 28 tables.",
     "urdwell": "UrdWell: top-1 recall from 0.55 to 0.60 on 419 LongMemEval questions, full benchmark run cut from 60 h to 8.8 h.",
     "hindsight": "HindSight: 35 test scenarios, 7 verdict families, full audit in 8.5 seconds.",
 }
